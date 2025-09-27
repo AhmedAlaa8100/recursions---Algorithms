@@ -116,7 +116,7 @@ The power function uses a divide-and-conquer approach:
 3. **Divide**: Calculate power(x, n//2)
 4. **Conquer**:
    - If n is even: return y \* y
-   - If n is odd: return x _ y _ y
+   - If n is odd: return x \* y \* y
 
 **Why this is efficient**: Instead of multiplying x n times (O(n)), we only need log(n) multiplications.
 
@@ -200,9 +200,6 @@ Contributions are welcome! Please feel free to submit a Pull Request. For major 
 4. Push to the branch (`git push origin feature/AmazingFeature`)
 5. Open a Pull Request
 
-## 📄 License
-
-This project is open source and available under the [MIT License](LICENSE).
 
 ## 👨‍💻 Author
 

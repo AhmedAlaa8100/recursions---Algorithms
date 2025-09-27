@@ -64,7 +64,7 @@ Both implementations showcase advanced recursive techniques and provide signific
 1. Clone the repository:
 
 ```bash
-git clone https://github.com/yourusername/recursive-algorithms.git
+git clone https://github.com/DELL/recursive-algorithms.git
 cd recursive-algorithms
 ```
 
@@ -206,10 +206,10 @@ This project is open source and available under the [MIT License](LICENSE).
 
 ## 👨‍💻 Author
 
-**Your Name**
+**Ahmed Alaa**
 
-- GitHub: [@yourusername](https://github.com/yourusername)
-- Email: your.email@example.com
+- GitHub: [@AhmedAlaa8100](https://github.com/AhmedAlaa8100)
+- Email: es-ahmed.alaa2027@alexu.edu.eg
 
 ---
 
